@@ -53,8 +53,8 @@
 
 ```html
 <!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-MFLSQ07PGM"></script>
-<!-- GA ID: G-MFLSQ07PGM -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZWF15D45V8"></script>
+<!-- GA ID: G-ZWF15D45V8 -->
 
 <!-- Meta Pixel ID: 1078294070265498 -->
 <!-- TikTok Pixel ID: CVPVVPJC77U3Q9FF4TE0 -->
